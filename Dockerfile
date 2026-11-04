@@ -118,3 +118,6 @@ RUN git clone --depth=1 https://github.com/NumericalEarth/Breeze.jl /tmp/Breeze.
 
 # Remove fake libcuda.so.1
 RUN rm -fv libcuda.so.1
+
+# Clean up registry to avoid keeping a stale registry around.
+RUN rm -rf /usr/local/share/julia/registries
